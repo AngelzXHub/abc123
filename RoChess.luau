@@ -30,7 +30,7 @@ task.spawn(function()
                 local from = Engine.algToIndex64(bestUci:sub(1,2))
                 local to = Engine.algToIndex64(bestUci:sub(3,4))
                 if from and to then
-                    print(pcall(function() App.onBoardMove(from, to, 0, false) end))
+                    pcall(function() App.onBoardMove(from, to, 0, false) end)
                     task.wait(1.5)
                 end
             end
